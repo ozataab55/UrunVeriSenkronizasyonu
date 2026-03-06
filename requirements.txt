@@ -1,0 +1,4 @@
+# Product Data Sync - MySQL
+# Python 3.8+
+
+pymysql==1.1.0
